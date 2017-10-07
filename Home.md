@@ -12,4 +12,4 @@ Date | Description
 ---- | -----------
 10/7/2017 | Released v1.0.0
 ## Download
-[Nuget package](https://www.nuget.org/packages/Mendz.Data/)
+[NuGet package](https://www.nuget.org/packages/Mendz.Data/)
