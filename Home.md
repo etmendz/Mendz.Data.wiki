@@ -1,5 +1,5 @@
 # Welcome to the Mendz.Data wiki!
-Mendz.Data provides tools and guidance for creating data access contexts and repositories. It contains classes and types that can be used to create data context and repository class libraries that "hides" data access specifics from the application layer.
+Mendz.Data provides tools and guidance for creating data access contexts and repositories. It contains classes and types that can be used to create data context and repository class libraries that "hide" or "shield" data access details, specifics and technicalities from the application layer.
 ## Contents
 Namespace | Description
 ---- | -----------
