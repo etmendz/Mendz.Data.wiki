@@ -10,6 +10,7 @@ Mendz.Data.Repository.Async | Provides asynchronous CRUDS interfaces for buildin
 ## Announcements
 Date | Description
 ---- | -----------
+10/12/2017 | Released v1.1.0
 10/7/2017 | Released v1.0.0
 ## Download
 [NuGet package](https://www.nuget.org/packages/Mendz.Data/)
