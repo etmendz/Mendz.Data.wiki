@@ -3,6 +3,7 @@ Mendz.Data provides tools and guidance for creating data access contexts and rep
 ## Announcements
 Date | Description
 ---- | -----------
+11/7/2017 | Minor build update.
 10/12/2017 | Released v1.1.0<br />*Mendz.Data.EntityFramework 1.0.0 is now obsolete. Mendz.Data.EntityFramework 1.0.0 is compatible only with Mendz.Data 1.0.0. The recommendation is to use Mendz.Data 1.1.0 or higher to define EF repositories derived from Mendz.Data.Common.DbRepositoryBase. See samples listed below.*
 10/7/2017 | Released v1.0.0
 ## Namespaces
