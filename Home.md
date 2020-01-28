@@ -3,6 +3,7 @@ Mendz.Data provides tools and guidance for creating data access contexts and rep
 ## Announcements
 Date | Description
 ---- | -----------
+1/27/2020 | Released v1.3.0. Note breaking changes: I*Async interfaces renamed to IAsync* name format.
 11/7/2017 | Released v1.1.1.
 10/12/2017 | Released v1.1.0<br />*Mendz.Data.EntityFramework 1.0.0 is now obsolete. Mendz.Data.EntityFramework 1.0.0 is compatible only with Mendz.Data 1.0.0. The recommendation is to use Mendz.Data 1.1.0 or higher to define EF repositories derived from Mendz.Data.Common.DbRepositoryBase. See samples listed below.*
 10/7/2017 | Released v1.0.0
@@ -45,11 +46,11 @@ Provides asynchronous CRUDS interfaces for building repositories.
 #### Contents
 Name | Description
 ---- | -----------
-IDbDataCreatableAsync | Defines a database data that can be created asynchronously.
-IDbDataReadableAsync | Defines a database data that can be read asynchronously.
-IDbDataUpdatableAsync | Defines a database data that can be updated asynchronously.
-IDbDataDeletableAsync | Defines a database data that can be deleted asynchronously.
-IDbDataSearchableAsync | Defines a database data that can be searched asynchronously.
+IAsyncDbDataCreatable | Defines a database data that can be created asynchronously.
+IAsyncDbDataReadable | Defines a database data that can be read asynchronously.
+IAsyncDbDataUpdatable | Defines a database data that can be updated asynchronously.
+IAsyncDbDataDeletable | Defines a database data that can be deleted asynchronously.
+IAsyncDbDataSearchable | Defines a database data that can be searched asynchronously.
 ## Examples
 * [TestDbContext](https://github.com/etmendz/Mendz.Data/wiki/Sample:-TestDbContext) shows how to create a semi-self-initializing DbContext instance.
 * [EFTestRepositories](https://github.com/etmendz/Mendz.Data/wiki/Sample:-EFTestRepositories) shows a sample repository that derives from DbRepositoryBase and implements the Mendz.Data.Repository CRUDS interfaces.
